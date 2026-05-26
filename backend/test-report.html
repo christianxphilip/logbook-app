@@ -1,0 +1,137 @@
+
+    <!DOCTYPE html>
+    <html>
+    <head>
+      <style>
+        body { font-family: Arial, sans-serif; line-height: 1.6; color: #333; }
+        .container { max-width: 800px; margin: 0 auto; padding: 20px; border: 1px solid #ddd; border-radius: 8px; }
+        .header { text-align: center; margin-bottom: 30px; border-bottom: 2px solid #007bff; padding-bottom: 10px; }
+        .section { margin-bottom: 30px; }
+        .section-title { font-size: 18px; font-weight: bold; color: #007bff; margin-bottom: 15px; border-left: 4px solid #007bff; padding-left: 10px; }
+        .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+        .card { background: #f8f9fa; padding: 15px; border-radius: 4px; }
+        .label { font-weight: bold; color: #555; }
+        .value { float: right; }
+        .discrepancy-box { padding: 15px; border-radius: 4px; margin-top: 10px; font-weight: bold; }
+        .shortage { background-color: #f8d7da; color: #721c24; border: 1px solid #f5c6cb; }
+        .surplus { background-color: #fff3cd; color: #856404; border: 1px solid #ffeeba; }
+        .balanced { background-color: #d4edda; color: #155724; border: 1px solid #c3e6cb; }
+      </style>
+    </head>
+    <body>
+      <div class="container">
+        <div class="header">
+          <h1>Logbook Report</h1>
+          <p>Wednesday, January 28, 2026</p>
+        </div>
+
+        <div class="section">
+          <div class="section-title">Staff Information</div>
+          <div class="grid">
+            <div class="card"><span class="label">Opening Staff:</span> <span class="value">John Doe</span></div>
+            <div class="card"><span class="label">Closing Staff:</span> <span class="value">Jane Smith</span></div>
+          </div>
+        </div>
+
+        <div class="section">
+          <div class="section-title">Calculated Results</div>
+          <div class="card">
+            <div style="margin-bottom: 8px;"><span class="label">ON POS Gross:</span> <span class="value">₱22,000.00</span></div>
+            <div style="margin-bottom: 8px;"><span class="label">ON POS Net:</span> <span class="value">₱17,000.00</span></div>
+            <div style="margin-bottom: 8px; border-top: 1px solid #ddd; padding-top: 8px;"><span class="label">ON HAND Gross:</span> <span class="value">₱21,900.00</span></div>
+            <div style="margin-bottom: 8px;"><span class="label">ON HAND Net:</span> <span class="value">₱16,900.00</span></div>
+            <div style="margin-bottom: 8px; border-top: 1px solid #ddd; padding-top: 8px;"><span class="label">Expenses (Cash Register):</span> <span class="value">₱50.00</span></div>
+            <div style="margin-bottom: 8px;"><span class="label">Total Expenses (All):</span> <span class="value">₱50.00</span></div>
+            
+            <div class="discrepancy-box shortage">
+              <span class="label">Total Discrepancy:</span> <span class="value">-₱50.00</span>
+              <div style="font-size: 12px; margin-top: 5px; font-weight: normal;">
+                Cash Discrepancy: -₱50.00 | GCash Discrepancy: ₱0.00
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section">
+          <div class="section-title">Closing Balances (POS vs HAND)</div>
+          <table style="width: 100%; border-collapse: collapse;">
+            <thead>
+              <tr style="background-color: #f8f9fa;">
+                <th style="padding: 8px; text-align: left; border-bottom: 2px solid #dee2e6;">Type</th>
+                <th style="padding: 8px; text-align: right; border-bottom: 2px solid #dee2e6;">ON POS</th>
+                <th style="padding: 8px; text-align: right; border-bottom: 2px solid #dee2e6;">ON HAND</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td style="padding: 8px; border-bottom: 1px solid #eee;">Cash</td>
+                <td style="padding: 8px; border-bottom: 1px solid #eee; text-align: right;">₱15,000.00</td>
+                <td style="padding: 8px; border-bottom: 1px solid #eee; text-align: right;">₱14,900.00</td>
+              </tr>
+              <tr>
+                <td style="padding: 8px; border-bottom: 1px solid #eee;">GCash</td>
+                <td style="padding: 8px; border-bottom: 1px solid #eee; text-align: right;">₱5,000.00</td>
+                <td style="padding: 8px; border-bottom: 1px solid #eee; text-align: right;">₱5,000.00</td>
+              </tr>
+              <tr>
+                <td style="padding: 8px; border-bottom: 1px solid #eee;">Grab</td>
+                <td style="padding: 8px; border-bottom: 1px solid #eee; text-align: right;">₱2,000.00</td>
+                <td style="padding: 8px; border-bottom: 1px solid #eee; text-align: right;">₱2,000.00</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="section">
+          <div class="section-title">Expenses</div>
+          
+      <table style="width: 100%; border-collapse: collapse;">
+        <thead>
+          <tr style="background-color: #f8f9fa;">
+            <th style="padding: 8px; text-align: left; border-bottom: 2px solid #dee2e6;">Expense</th>
+            <th style="padding: 8px; text-align: left; border-bottom: 2px solid #dee2e6;">Source</th>
+            <th style="padding: 8px; text-align: right; border-bottom: 2px solid #dee2e6;">Amount</th>
+          </tr>
+        </thead>
+        <tbody>
+          
+      <tr>
+        <td style="padding: 8px; border-bottom: 1px solid #eee;">Coffee Beans</td>
+        <td style="padding: 8px; border-bottom: 1px solid #eee;">cashRegister</td>
+        <td style="padding: 8px; border-bottom: 1px solid #eee; text-align: right;">₱50.00</td>
+      </tr>
+    
+        </tbody>
+        <tfoot>
+          <tr style="font-weight: bold; background-color: #f8f9fa;">
+            <td colspan="2" style="padding: 8px; text-align: right;">Total Expenses:</td>
+            <td style="padding: 8px; text-align: right;">₱50.00</td>
+          </tr>
+        </tfoot>
+      </table>
+    
+        </div>
+
+        <div class="section">
+          <div class="section-title">Checklists Summary</div>
+          
+      <div style="margin-bottom: 15px; padding: 10px; border: 1px solid #eee; border-radius: 4px;">
+        <div style="font-weight: bold; margin-bottom: 5px;">Opening Checklist</div>
+        <p style="color: #d9534f; margin: 5px 0;">⚠️ <strong>1 Incomplete Items</strong></p>
+        <p style="margin: 5px 0;"><strong>Justification:</strong> Inventory check skipped due to rush</p>
+        <p style="margin: 5px 0;"><strong>Turnover Notes:</strong> Everything looks good</p>
+      </div>
+    
+          
+      <div style="margin-bottom: 15px; padding: 10px; border: 1px solid #eee; border-radius: 4px;">
+        <div style="font-weight: bold; margin-bottom: 5px;">Closing Checklist</div>
+        <p style="color: #5cb85c; margin: 5px 0;">✓ All items completed</p>
+        
+        <p style="margin: 5px 0;"><strong>Turnover Notes:</strong> Busy shift, coffee machine needs cleaning tomorrow</p>
+      </div>
+    
+        </div>
+      </div>
+    </body>
+    </html>
+  
